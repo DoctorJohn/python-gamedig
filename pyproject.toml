@@ -42,6 +42,9 @@ dev = [
     "pytest>=8.3.3",
     "ruff>=0.6.9",
 ]
+publish = [
+    "pypi-attestations==0.0.31",
+]
 
 [tool.maturin]
 features = ["pyo3/extension-module"]
